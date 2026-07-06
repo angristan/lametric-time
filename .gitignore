@@ -1,0 +1,16 @@
+tmp/
+*.cookie
+*.cookies
+*cookies*.txt
+login*.html
+after-login*.html
+devices*.html
+account*.html
+*.headers
+*.response
+*.local
+*.env
+*.secret
+*.log
+*.json.tmp
+
